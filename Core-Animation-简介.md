@@ -91,3 +91,13 @@ An object that provides a flexible method of defining animated transformations.
 
 该类提供了一个非常灵活的、用来定义动画装欢效果的方法。
 
+### Animation Groups
+***
+#### CAAnimationGroup
+An object that allows multiple animations to be grouped and run concurrently.
+
+该类可以用来将多个动画效果分组，并同步运行。
+#### CATransaction
+A mechanism for grouping multiple layer-tree operations into atomic updates to the render tree.
+
+动画效果的事务类，该机制可以将多个图层树形操作组织成一个对渲染树的原子（原子性，即不可分割的单一性）更新操作。
