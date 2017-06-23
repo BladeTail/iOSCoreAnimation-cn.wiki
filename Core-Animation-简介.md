@@ -60,8 +60,12 @@ A layer that draws a color gradient over its background color, filling the shape
 ***
 #### CAAnimation
 The abstract superclass for Core Animation animations.
+
+Core Animation动画的抽象超类（即最基础的抽象类）。
 #### CAAnimationDelegate
 Methods your app can implement to respond when animations start and stop.
+
+用于处理响应动画开始和结束的代理。
 #### CAPropertyAnimation
 An abstract subclass of CAAnimation for creating animations that manipulate the value of layer properties.
 #### CABasicAnimation
