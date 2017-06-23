@@ -116,6 +116,8 @@ A function that defines the pacing of an animation as a timing curve.
 #### CAMediaTiming
 Methods that model a hierarchical timing system, allowing objects to map time between their parent and local time.
 
-
+该类提供一系列的方法用来模拟分层的计时系统，使得实例对象可以确定它们的父类与本地时间的时间差。
 #### CADisplayLink
 A timer object that allows your application to synchronize its drawing to the refresh rate of the display.
+
+计时器类，使应用程序同步其显示效果和刷新频率可以同步。
