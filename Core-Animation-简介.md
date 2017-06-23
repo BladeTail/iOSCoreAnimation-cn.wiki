@@ -1,7 +1,7 @@
 # Core Animation
 Render, compose, and animate visual elements.
 
-将可视化元素进行渲染、布局、动态展示。
+将可视化元素进行渲染、布局、动态展示（对于具体类的定义和方法说明，就不进行描述了，但是可能在关键代码说明的地方会进行说明）。
 
 ***
 ### Overview
@@ -15,7 +15,7 @@ Core Animation在不需要重负荷使用CPU、不降低APP性能的情况下，
 ## Topics
 
 ### Layer Basics
-
+图层相关的基本类说明
 #### CALayer
 An object that manages image-based content and allows you to perform animations on that content.
 
@@ -39,5 +39,41 @@ An object that provides a constraint-based layout manager.
 #### CAAction
 An interface that allows objects to respond to actions triggered by a CALayer.
 这是一个接口类，让一些对象对图层类所触发的一些动作进行响应。
+### Text, Shapes, and Gradients
+文本，形状，渐变 相关说明
+***
+
+#### CATextLayer
+A layer that provides simple text layout and rendering of plain or attributed strings.
+该图层类用于处理纯文本的布局，并对纯文本或者属性化字符串的渲染。
+#### CAShapeLayer
+A layer that draws a cubic Bezier spline in its coordinate space.
+
+该图层类用于在自己的坐标空间内，绘画立体贝塞尔曲线。
+#### CAGradientLayer
+A layer that draws a color gradient over its background color, filling the shape of the layer (including rounded corners).
+
+该图层类用于在其背景色上绘画一个梯度的渐变效果，来填充该图层的整个形状（包括圆角）。
+
+### Animation
+动画
+***
+#### CAAnimation
+The abstract superclass for Core Animation animations.
+#### CAAnimationDelegate
+Methods your app can implement to respond when animations start and stop.
+#### CAPropertyAnimation
+An abstract subclass of CAAnimation for creating animations that manipulate the value of layer properties.
+#### CABasicAnimation
+An object that provides basic, single-keyframe animation capabilities for a layer property.
+#### CAKeyframeAnimation
+An object that provides keyframe animation capabilities for a layer object.
+#### CASpringAnimation
+An animation that applies a spring-like force to a layer's properties.
+#### CATransition
+An object that provides an animated transition between a layer's states.
+#### CAValueFunction
+An object that provides a flexible method of defining animated transformations.
+
 
 
