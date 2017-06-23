@@ -92,6 +92,7 @@ An object that provides a flexible method of defining animated transformations.
 该类提供了一个非常灵活的、用来定义动画装欢效果的方法。
 
 ### Animation Groups
+动画分组
 ***
 #### CAAnimationGroup
 An object that allows multiple animations to be grouped and run concurrently.
@@ -101,3 +102,20 @@ An object that allows multiple animations to be grouped and run concurrently.
 A mechanism for grouping multiple layer-tree operations into atomic updates to the render tree.
 
 动画效果的事务类，该机制可以将多个图层树形操作组织成一个对渲染树的原子（原子性，即不可分割的单一性）更新操作。
+## Animation Timing
+动画计时
+***
+#### CACurrentMediaTime
+Returns the current absolute time, in seconds.
+
+返回当前的绝对时间值，单位：秒
+#### CAMediaTimingFunction
+A function that defines the pacing of an animation as a timing curve.
+
+一个使用时间曲线来定义某个动画的节奏的方法。
+#### CAMediaTiming
+Methods that model a hierarchical timing system, allowing objects to map time between their parent and local time.
+
+
+#### CADisplayLink
+A timer object that allows your application to synchronize its drawing to the refresh rate of the display.
