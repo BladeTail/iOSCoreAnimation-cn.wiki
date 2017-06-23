@@ -68,16 +68,26 @@ Methods your app can implement to respond when animations start and stop.
 用于处理响应动画开始和结束的代理。
 #### CAPropertyAnimation
 An abstract subclass of CAAnimation for creating animations that manipulate the value of layer properties.
+
+CAAnimation的抽象超类，用来创建动画效果，使得图层的属性更丰富多彩。
 #### CABasicAnimation
 An object that provides basic, single-keyframe animation capabilities for a layer property.
+
+顾名思义，基础动画类，可以用来为图层创建基本的单一关键帧动画效果。
 #### CAKeyframeAnimation
 An object that provides keyframe animation capabilities for a layer object.
+
+关键帧动画效果类。
 #### CASpringAnimation
 An animation that applies a spring-like force to a layer's properties.
+
+弹跳动画效果类。
 #### CATransition
 An object that provides an animated transition between a layer's states.
+
+该类用来处理某图层状态变化之间的动态转场动画效果。
 #### CAValueFunction
 An object that provides a flexible method of defining animated transformations.
 
-
+该类提供了一个非常灵活的、用来定义动画装欢效果的方法。
 
