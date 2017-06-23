@@ -121,3 +121,38 @@ Methods that model a hierarchical timing system, allowing objects to map time be
 A timer object that allows your application to synchronize its drawing to the refresh rate of the display.
 
 计时器类，使应用程序同步其显示效果和刷新频率可以同步。
+### Particle Systems
+粒子系统 ***
+#### CAEmitterLayer
+A layer that emits, animates, and renders a particle system.
+
+发射、动态化、渲染某个粒子系统的图层。
+#### CAEmitterCell
+The definition of a particle emitted by a CAEmitterLayer.
+
+被一个CAEmitterLayer图层发射的粒子对象。
+
+### Advanced Layer Options
+高级图层选项 ***
+#### CAScrollLayer
+A layer that displays scrollable content larger than its own bounds.
+
+一个可滑动的图层，可以用来容纳比自身边界更大的内容。
+#### CATiledLayer
+A layer that provides a way to asynchronously provide tiles of the
+layer's content, potentially cached at multiple levels of detail.
+
+该图层实体类对象可以用来为不同的图层内容异步的标上一个标题，该对象会被隐式的在多个细节层缓存进内存。
+#### CATransformLayer
+CATransformLayer objects are used to create true 3D layer hierarchies,
+rather than the flattened hierarchy rendering model used by other
+CALayer classes.
+
+该类对象用于创建真实的3D图层，而不是由其他的CALayer图层类平滑层级渲染后的模型。
+#### CAReplicatorLayer
+A layer that creates a specified number of copies of its sublayers (the
+source layer), each copy potentially having geometric, temporal, and
+color transformations applied to it.
+
+
+该图层类可以创建多个指定数量的子图层，每一个都会具有几何状的、带有颜色属性的临时变换特性。
