@@ -122,7 +122,8 @@ A timer object that allows your application to synchronize its drawing to the re
 
 计时器类，使应用程序同步其显示效果和刷新频率可以同步。
 ### Particle Systems
-粒子系统 ***
+粒子系统 
+***
 #### CAEmitterLayer
 A layer that emits, animates, and renders a particle system.
 
